@@ -1,0 +1,789 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    width: 1440px;
+    max-width: 90%;
+    margin: auto;
+}
+
+header {
+    height: 90%;
+    box-shadow: 0px 1px 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+header .top-bar-container {
+    width: 1440px;
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: flex-end;
+}
+
+header section.top-bar ul {
+    list-style-type: none;
+    margin: 0;
+    background-color: black;
+    clip-path: polygon(40px 0, 100% 0, 100% 100%, 0% 100%);
+    padding: 8px;
+}
+
+header section.top-bar ul li{
+    display: inline-block;
+    margin-left: 26px;
+}
+
+header section.top-bar a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+header section.top-bar a:hover {
+    cursor: pointer;
+    color: blue;
+    text-decoration: underline;
+}
+
+header section.logo {
+    display: flex;
+    align-items: center;
+}
+
+header section.logo img {
+    width: 70px;
+}
+
+header section.logo span {
+    font-weight: 600;
+    font-size: 26px;
+    color: black;
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-left: 26px;
+}
+
+header nav ul li:first-of-type {
+    margin-left: 0;
+}
+
+header nav ul li.menu-icon {
+    display: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+header nav ul li a:hover {
+    cursor: pointer;
+    color: blue;
+    text-decoration: underline;
+}
+
+.login-dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: white;
+  min-width: 160px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.dropdown-content a:hover {
+  background: #f2f2f2;
+}
+
+.login-dropdown:hover .dropdown-content {
+  display: block;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+section.freelancer {
+    height: 54px;
+    background-color: #3140FC;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+section.freelancer p {
+    color: white;
+    margin: 0;
+    font-size: 19px;
+    font-weight: 400;
+
+}
+
+section.freelancer button[type=submit] {
+    padding: 5px;
+    color: white;
+    background-color: #3140FC;
+    border: 1px solid white;
+    border-radius: 5px;
+    width: 106px;
+    max-width: 100%;
+    height: 50px;
+    cursor: pointer;
+    margin-left: 24px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+section.freelancer button[type=submit]:hover {
+    color: black;
+    background-color: yellow;
+    border: 1px solid yellow;
+}
+
+section.loan .container {
+    background-color: #3e4afa;
+    width: 100%;
+    max-width: 100%;  
+}
+
+section.loan .container h1 {
+    margin: 0;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 0;
+    color: white;
+}
+
+section.loan .container .loan-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 50px;
+}
+
+section.loan .loan-info .loan-pictures {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section.loan .loan-info .loan-pictures img {
+    width: 600px;
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 0 10px 5px 0;
+}
+
+section.loan .toll-free {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section.loan .toll-free img {
+    width: 110%;
+    max-width: 110%;
+    height: 500px;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+section.loan .toll-free button {
+    width: 350px;
+    height: 70px;
+    border-radius: 10px;
+    color: black;
+    background-color: white;
+    border: 1px solid black;
+    font-size: 27px;
+    font-weight: 600;
+    padding: 10px;
+    cursor: pointer;
+}
+
+section.loan .toll-free button:hover {
+    color: black;
+    background-color: #3e4afa;
+    border: 1px solid black;
+}
+
+section.business-slider .container {
+    display: flex;
+    justify-content: space-around;
+}
+
+section.business-slider .business {
+    box-shadow: 0px 1px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;
+    padding: 40px;
+    width: 33%;
+    margin: 50px 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+section.business-slider .business .business-picture img {
+    max-width: 100%;
+}
+
+section.business-slider .business .business-info {
+    margin-top: 10px;
+}
+
+section.business-slider .business .business-info h3 {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 30px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+section.business-slider .business .business-info p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 30px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+section.business-slider .business .business-info button {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    border: 1px solid #3e4afa;
+    border-radius: 25px;
+    color: white;
+    background-color: #3e4afa;
+    width: 220px;
+    height: 44px;
+    max-width: 100%;
+    cursor: pointer;
+}
+
+section.business-slider .business .business-info button:hover {
+    cursor: pointer;
+    color: white;
+    background-color: black;
+    border: 1px solid #3e4afa;
+}
+
+section.aboutus .container {
+    display: flex;
+    background-color: #3140FC;
+    padding: 20px 0 30px 8px;
+    margin-bottom: 30px;
+    border-radius: 26px;
+}
+
+section.aboutus .aboutus-info {
+    color: white;
+}
+
+section.aboutus .aboutus-info h2 {
+    font-size: 30px;
+    font-weight: 700;
+    width: 500px;
+    margin-bottom: 10px;
+}
+
+section.aboutus .aboutus-info hr {
+    border: none;
+    background-color: white;
+    width: 40px;
+    margin: 0;
+    height: 6px;
+    margin-bottom: 20px;
+}
+
+section.aboutus .aboutus-info p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    width: 800px;
+    padding: 0;
+    margin: 0;
+}
+
+section.aboutus .grid-container {
+    display: grid;
+    grid-template-columns: repeat(2,150px);
+    margin-left: 50px;
+    grid-column-gap: 60px;
+}
+
+section.aboutus .grid-container div {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    margin: 20px 0px;
+}
+section.aboutus .aboutus-info h3 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 30px;
+    margin-top: 12px;
+    margin-bottom: 0px;
+}
+
+section.aboutus .aboutus-video video {
+    width: 540px;
+    max-width: 100%;
+    height: 540px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+section.customer {
+    background-color: #3140FC;
+    color: white;
+    margin: auto;
+}
+
+section.customer .container {
+    text-align: center;
+    padding: 88px 0 34px 0;
+    width: 880px;
+    max-width: 100%;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+section.customer p {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 28px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+section.customer h3 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 42px;
+    margin: 20px;
+    color: black;
+}
+
+section.partnered {
+    text-align: center;
+    padding: 15px;
+}
+
+section.partnered h2 {
+    color: #3140FC;
+    margin: 0;
+    padding: 0;
+}
+
+section.partnered b {
+    margin: 0;
+}
+
+section.partnered p {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 28px;
+    margin-bottom: 10px;
+}
+
+/* ############################ */
+/* <!-- Automatic Scroller --> */
+/* ############################ */
+/* Slider container */
+.auto-slider {
+  width: 1140px;
+  height: 390px;
+  margin: 40px auto;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Track that moves */
+.slider-track {
+  display: flex;
+  width: calc(1140px * 3); /* 3 images */
+  animation: slide 10s infinite;
+}
+
+/* Images */
+.slider-track img {
+  width: 1140px;
+  height: 390px;
+  object-fit: cover;
+}
+
+/* Animation */
+@keyframes slide {
+
+  /* First image */
+  0%   { transform: translateX(0); }
+  25%  { transform: translateX(0); }
+
+  /* Second image */
+  33%  { transform: translateX(-1140px); }
+  58%  { transform: translateX(-1140px); }
+
+  /* Third image */
+  66%  { transform: translateX(-2280px); }
+  91%  { transform: translateX(-2280px); }
+
+  /* Back to first */
+  100% { transform: translateX(0); }
+}
+
+/* ############################ */
+/* <!-- Automatic Scroller --> */
+/* ############################ */
+
+
+
+
+
+/* ############################ */
+/* <!-- location --> */
+/* ############################ */
+
+/* Whole section */
+.contact-section {
+  display: flex;
+  width: 100%;
+  height: 380px;          /* same height for both */
+}
+
+/* LEFT MAP */
+.map-box {
+  flex: 1;                /* 50% width */
+}
+
+.map-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(100%);
+}
+
+/* RIGHT DETAILS */
+.details-box {
+  flex: 1;                /* 50% width */
+  background-image: url(../images/background-image.png);
+  background-size: contain;
+  background-position: center;
+  color: white;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.details-box h2 {
+    margin-top: 10px;
+    padding: 0;
+}
+
+.details-box p {
+    padding: 0;
+    margin: 10px 0;
+}
+
+.details-box h5 {
+    margin: 0;
+    padding: 0;
+}
+
+/* Form grid */
+.loan-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.loan-form input,
+.loan-form select {
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+}
+
+section.contact-section .loan-form input[type=text]::placeholder {
+    color: black;
+} 
+
+section.contact-section .loan-form input[type=telada]::placeholder {
+    color: black;
+} 
+
+.loan-form button {
+  grid-column: span 2;
+  padding: 12px;
+  background: #1e40ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 50px;
+}
+/* ############################ */
+/* <!-- location --> */
+/* ############################ */
+
+footer {
+    background-color: #3140FC;
+    color: white;
+    padding: 50px;
+}
+
+footer .container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+
+footer .logo-info{
+    width: 390px;
+    max-width: 100%;
+}
+
+footer .logo-info img {
+    width: 332px;
+    height: 86px;
+    border-radius: 4px;
+}
+
+footer .logo-info p {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+footer .logo-info ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+footer .logo-info ul li {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+footer .logo-info ul li:last-of-type {
+    margin-bottom: 0px;
+}
+
+footer .logo-info ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+footer .footer-lists {
+    display: flex;
+}
+
+footer .footer-lists ul {
+    list-style-type: none;
+}
+
+footer .footer-lists ul li.list-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+footer .footer-lists ul li {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+footer .footer-lists ul li:last-of-type {
+    margin-bottom: 0px;
+}
+
+footer .footer-lists ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+footer .footer-lists ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+footer .footer-lists .gallery-pictures {
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    grid-row-gap: 10px;
+    grid-column-gap: 0px;
+    margin-top: 20px;
+}
+
+footer .footer-lists .gallery-pictures img {
+    width: 74px;
+    height: 74px;
+    display: grid;
+    grid-template-columns: repeat(3,150px);
+}
+
+
+/* ############################## */
+/* Styles for tablet */
+/* ############################## */
+@media screen and (max-width: 960px) {
+    
+    .container {
+        width: 92%;
+        max-width: 92%;
+    }
+
+    header .top-bar-container {
+        display: none;
+    }
+
+    header nav ul li {
+        display: none;
+    }
+
+    header nav ul li.menu-icon {
+        display: inline-block;
+    }
+    
+    .menu-icon {
+        width: 30px;
+        cursor: pointer;
+    }
+
+    .menu-icon span {
+        display: block;
+        height: 3px;
+        background: black;
+        margin: 6px 0;
+        border-radius: 2px;
+        transition: 0.3s;
+    }
+
+    section.freelancer {
+        display: none;
+    }
+
+    section.loan .toll-free {
+        margin-left: 50px;
+
+    }
+
+    section.business-slider .business {
+        width: 20%;
+    }
+
+    section.aboutus .aboutus-video video {
+        display: none;
+    }
+    
+    footer .footer-lists {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* ############################## */
+/* Styles for mobile */
+/* ############################## */
+@media screen and (max-width: 576px) {
+    
+    .container {
+        width: 92%;
+        max-width: 92%;
+    }
+
+    section.loan .container .loan-info {
+        flex-wrap: wrap;
+    }
+
+    section.loan .toll-free {
+        margin-left: 0px;
+    }
+    
+    section.business-slider .container {
+        flex-wrap: wrap;
+    }
+
+    section.business-slider .business {
+        width: 85%;
+        margin: 50px 0 0 0;
+    }
+    
+    section.aboutus .container {
+        margin-top: 30px;
+    }
+
+    section.aboutus .aboutus-info p {
+        width: 92%;
+    }
+
+    section.customer .container {
+        padding: 30px;
+        width: 92%;
+        max-width: 92%;
+    }
+
+    .contact-section {
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;   
+        margin-bottom: 250px;      
+    }
+
+    footer .container {
+        flex-wrap: wrap;
+    }
+
+    footer .logo-info{
+        width: 100%;
+        max-width: 100%;
+    }
+
+    footer .footer-lists {
+        flex-direction: column;
+        width: 100%;
+        max-width: 1005;
+    }
+
+    footer .footer-lists ul {
+        padding: 0;
+    }              
+
+}
